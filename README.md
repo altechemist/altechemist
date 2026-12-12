@@ -38,6 +38,11 @@ A strength-training app that sets working weights from your estimated one-rep ma
 
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/> <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/> <img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase"/>
 
+### 🏫 [CSRMS: Campus Service Request Management System](https://github.com/altechemist/NADV74) · group project
+A campus help-desk where students log problems, staff assign and resolve them, and three simulated ESP32 sensors (network, water leak, fire/smoke) raise tickets on their own. JWT auth with role-based access, 61 automated tests, and CI that runs the Django suite, frontend build and IoT checks on every push.
+
+<img src="https://img.shields.io/badge/Django%20REST-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django REST"/> <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/> <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32"/> <img src="https://img.shields.io/badge/Wokwi-00A3A3?style=for-the-badge&logo=arduino&logoColor=white" alt="Wokwi"/> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright"/> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+
 ### 🔒 Contract work (private repos)
 - 🛒 **Atlegile Marketing:** Node.js and Express API behind a SvelteKit web store, CMS and Expo mobile app, with four payment gateways
 - ✍️ **The Start Up Legal:** backend for a document-signing platform with Home Affairs and CIPC verification and AI face matching
